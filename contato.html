@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato — Guilherme Gomes Pinto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><span class="brand-mark">GP</span>
+        <span class="brand-name">Guilherme Gomes Pinto</span></div>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+          <li><a href="curriculo.html" class="cv-btn">Currículo</a></li>
+        </ul>
+        <button class="mobile-menu-btn" aria-label="Abrir menu">☰</button>
+      </nav>
+      
+    </div>
+
+  </header>
+
+  <main>
+    <section class="content fade-in contact-page">
+       <a class="back-link" href="index.html">← Voltar ao início</a>
+      <h2>Entre em contato</h2>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <input id="nome" type="text" placeholder="Seu nome" required>
+        <input id="email" type="email" placeholder="Seu e-mail" required>
+        <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+        <p id="feedback" role="status" aria-live="polite"></p>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© 2025 Guilherme Gomes Pinto - Todos os direitos reservados.</p></div></footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
